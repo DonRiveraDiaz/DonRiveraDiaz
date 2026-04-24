@@ -77,7 +77,7 @@
 
 | Degree | Institution | Year |
 |---|---|---|
-| **M.S. Information Technology** | University of Cincinnati | Enrolled 2026 |
+| **M.S. Information Technology** | University of Cincinnati | 2026 |
 | **Graduate Certificate: Data-Driven Cybersecurity** | University of Cincinnati | 2025 |
 | **M.Ed. Educational Technology** | University of Northern Colorado | 2025 |
 | **Certificate in Design & Instruction** | University of Northern Colorado | 2025 |
