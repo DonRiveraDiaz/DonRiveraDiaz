@@ -5,8 +5,8 @@
 > Bridging data engineering, cloud infrastructure, and AI-powered solutions to build secure, scalable, and governed data platforms across AWS, Azure, and GCP — with hands-on experience in Python, SQL, machine learning pipelines, and full-stack development.
 
 📍 Remote-Available Nationwide  
-📬 DonRiveraDiaz@gmail.com · [(904) 452-4242](tel:9044524242)  
-🔗 [LinkedIn](https://linkedin.com/in/donriveradiaz) · [LeetCode](https://leetcode.com/u/donriveradiaz) · [Medium](#) · [GitHub](https://github.com/DonRiveraDiaz)
+📬 AIRiveraDiaz@gmail.com.com · (630) 447-9657
+🔗 [LinkedIn](https://linkedin.com/in/donriveradiaz) · [LeetCode](https://leetcode.com/u/donriveradiaz) · [GitHub](https://github.com/DonRiveraDiaz)
 
 ---
 
